@@ -1,0 +1,16 @@
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\bin\Debug\net8.0-windows\Ejemplos menu.exe
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\bin\Debug\net8.0-windows\Ejemplos menu.deps.json
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\bin\Debug\net8.0-windows\Ejemplos menu.runtimeconfig.json
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\bin\Debug\net8.0-windows\Ejemplos menu.dll
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\bin\Debug\net8.0-windows\Ejemplos menu.pdb
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos_menu.ejemplo.resources
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.csproj.GenerateResource.cache
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.AssemblyInfoInputs.cache
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.AssemblyInfo.cs
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.csproj.CoreCompileInputs.cache
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.dll
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\refint\Ejemplos menu.dll
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.pdb
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\Ejemplos menu.genruntimeconfig.cache
+C:\Users\labc205\source\repos\Ejemplos menu\Ejemplos menu\obj\Debug\net8.0-windows\ref\Ejemplos menu.dll
