@@ -1,0 +1,11 @@
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.csproj.AssemblyReference.cache
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.Form1.resources
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.Form2.resources
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.Properties.Resources.resources
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.csproj.GenerateResource.cache
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.csproj.CoreCompileInputs.cache
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\bin\Debug\VariosFormularios.exe.config
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\bin\Debug\VariosFormularios.exe
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\bin\Debug\VariosFormularios.pdb
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.exe
+C:\Users\labc205\source\repos\VariosFormularios\VariosFormularios\obj\Debug\VariosFormularios.pdb
